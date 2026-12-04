@@ -12,7 +12,7 @@ Interactive calculator for preliminary member sizing, structural analysis and co
 - A4 report generator (PDF and print-ready HTML)
 
 ## Use
-Open the live site, or download `index.html` and open it in any modern browser. Everything runs in the browser; inputs are saved in the browser's local storage. Use **Export JSON** on the dashboard to keep a copy of a project.
+The calculator is password-protected: open the live site and enter the password (tick **Remember on this device** to skip it next time; add `#lock` to the link to forget it on a device). Everything runs in the browser; inputs are saved in the browser's local storage. Use **Export JSON** on the dashboard to keep a copy of a project.
 
 ## Standards
 MS EN 1990, MS EN 1991-1-1, MS EN 1992-1-1 and MS EN 1992-1-2 with the Malaysian National Annexes.
